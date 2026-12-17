@@ -1,0 +1,14 @@
+.build/
+artifacts/
+service-data/
+__pycache__/
+*.pyc
+.env
+*.env
+*.local.*
+*.keystore
+*.p12
+*.sqlite*
+*.pem
+*.key
+*.apk
